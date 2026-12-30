@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/profile_avatar.png" alt="Abinash Sahoo" width="150" />
+
 # Hi, I'm Abinash Sahoo 👋
 
 **M.Sc. Applied Mathematics @ NIT Warangal**  
