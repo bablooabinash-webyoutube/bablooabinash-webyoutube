@@ -67,4 +67,6 @@ Focused on **Mathematics · Statistics · Data Science · Time-Series Analysis �
 
 *Always happy to connect, learn, and discuss applied mathematics, probability & statistics, time-series modeling, data science, and quant research!*
 
+[![Email](https://img.shields.io/badge/Email-babloo.abinash%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:babloo.abinash@gmail.com)
+
 </div>
